@@ -1,0 +1,37 @@
+b2bbrandaccess_index:
+  path: /b2bbrandaccess
+  methods: [GET]
+  defaults:
+    _controller: 'Trep\B2BBrandAccess\Controller\AdminBrandAccessController::index'
+    _legacy_controller: AdminB2BBrandAccess
+    _legacy_link: AdminB2BBrandAccess
+
+b2bbrandaccess_edit:
+  path: /b2bbrandaccess/group/{groupId}
+  methods: [GET, POST]
+  requirements:
+    groupId: '[1-9][0-9]{0,9}'
+  defaults:
+    _controller: 'Trep\B2BBrandAccess\Controller\AdminBrandAccessController::edit'
+    _legacy_controller: AdminB2BBrandAccess
+
+b2bbrandaccess_audit:
+  path: /b2bbrandaccess/audit
+  methods: [GET]
+  defaults:
+    _controller: 'Trep\B2BBrandAccess\Controller\AdminBrandAccessController::audit'
+    _legacy_controller: AdminB2BBrandAccess
+
+b2bbrandaccess_preview:
+  path: /b2bbrandaccess/preview
+  methods: [GET]
+  defaults:
+    _controller: 'Trep\B2BBrandAccess\Controller\AdminBrandAccessController::preview'
+    _legacy_controller: AdminB2BBrandAccess
+
+b2bbrandaccess_integrations:
+  path: /b2bbrandaccess/integrations
+  methods: [GET]
+  defaults:
+    _controller: 'Trep\B2BBrandAccess\Controller\AdminBrandAccessController::integrations'
+    _legacy_controller: AdminB2BBrandAccess

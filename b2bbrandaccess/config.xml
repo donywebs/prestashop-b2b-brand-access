@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+  <name>b2bbrandaccess</name>
+  <displayName><![CDATA[B2B Brand Access]]></displayName>
+  <version><![CDATA[0.4.0]]></version>
+  <description><![CDATA[Gestisce l’abilitazione B2B e i brand autorizzati dei clienti.]]></description>
+  <author><![CDATA[donywebs]]></author>
+  <tab><![CDATA[administration]]></tab>
+  <is_configurable>0</is_configurable>
+  <need_instance>0</need_instance>
+</module>

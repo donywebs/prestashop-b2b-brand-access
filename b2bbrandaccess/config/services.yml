@@ -1,0 +1,11 @@
+services:
+  _defaults:
+    public: false
+    autowire: true
+    autoconfigure: true
+
+  Trep\B2BBrandAccess\Infrastructure\RuntimeFactory: ~
+  Trep\B2BBrandAccess\Form\GroupPolicyType: ~
+  Trep\B2BBrandAccess\Controller\AdminBrandAccessController:
+    public: true
+    tags: ['controller.service_arguments']

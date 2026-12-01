@@ -1,0 +1,28 @@
+{
+  "name": "trep/b2bbrandaccess",
+  "description": "PrestaShop B2B access with Hummingbird 2.0 theme integration",
+  "type": "prestashop-module",
+  "require": {
+    "php": "^8.3",
+    "ext-pdo": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Trep\\B2BBrandAccess\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/run.php && php tests/registration.php",
+    "test:database": "php tests/database.php",
+    "test:gate": "php tests/gate.php",
+    "test:policy": "php tests/policy.php",
+    "test:admin": "php tests/admin_repository.php",
+    "test:widgets": "php tests/widget_products.php",
+    "test:listings": "php tests/listing_guard.php",
+    "test:media": "php tests/media_authorization.php && php tests/media_file_locator.php && php tests/media_url_parser.php"
+  },
+  "version": "0.7.2",
+  "config": {
+    "prepend-autoloader": false
+  }
+}
